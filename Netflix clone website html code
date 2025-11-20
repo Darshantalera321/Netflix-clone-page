@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="netflix.css">
+</head>
+
+<body>
+    <div class="main">
+        <nav>
+            <img width="152px" src="Netflix_Logo_PMS.png" alt="">
+            <div class="flex">
+                <button class="btn">English</button>
+                <button class="btn1">Sign In</button>
+            </div>
+        </nav>
+        <div class="box">
+        </div>
+        <div class="hero">
+            <span>
+                <h2>Unlimited movies, TV shows and more</h2>
+            </span>
+            <span>
+                <p>Starts at ₹149. Cancel at any time.</p>
+            </span>
+            <span>
+                <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            </span>
+            <div class="butt">
+                <input class="input1" type="text" placeholder="Email Address">
+                <button class="btn3">Get Started ></button>
+            </div>
+        </div>
+        <div class="sepration"></div>
+    </div>
+    <div class="viedo">
+        <p>Coming soon</p>
+        <ul type="none">
+            <li><video height="550px" width="1250px" autoplay="autoplay" loop muted>
+                    <source src="date-announcement--netflix---billionaires-bunker.mp4">
+
+        </ul>
+    </div><br><br>
+
+
+    <div class="text">
+        <h3>Trending Now</h3>
+        <ul type="none">
+            <li><img height="225px" width="210px"
+                    src="AAAABWtQdcUd4n6VKz6HTm_IbI2cOq0VDU7fDQpomIXBLuCYqtJ4j8hj2pz7j6spnX2osjRgTMJQ9xkMieYZWqC6xC8G4tGlTLJBm3I.webp"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="AAAABYGL4_ns5MGTE5-Yd3ZQVB5apyY9yxQ39lxjT_27ehdoGzrxRwNc4osgXEeifcv9yO_MgMySL-p6hMxtQZnIEkZmyglIJ7wm7ik.webp"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="AAAABYVcRfFB91jy3f8-_Alb6H4RUzqXFRA7ejjOfCOXF20XLRVeCyT3ZFEimKbZAimt2ayVUWXSnp6ApNxpoK0mA3XzJD__irrDkdMD6lDrOFPSvQqP8s0xn2dNBaU9JxIu4lUd.webp"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="AAAABZ2Btia34ViHOdbGThR2xD0XYVD9vkdTkUULeET8PcHeq12ebMOJyLaTD1yS26NaRfUqDMknk2XnomOCg78WEKeN3VEDdOKzFRayBGveEZ-MeOaVD-v0z5P25idICKgt-nXX.webp"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="AAAABZFBdXweIqorvQIPkQbuKg9rFcZJJ8yCUzSX1ySYOsmrcMeUgLlY3YWvFcXee7lFjHwMT_Ofd03ttH-rTzAHPZskA6K-f4imBAY.png"
+                    alt=""></li>
+        </ul>
+    </div><br><br>
+    <div class="text1">
+        <h3>You Might Also Like</h3>
+        <ul type="none">
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABe3tNEjfnA7_nzFgucsIr4opp7WnPN4oMRTfrg5Gj8o382en1op43e_YSJVhJODvUAJ7ZiyV4jdPvCh95ORcIz77ijG-xbA1SqwCb4zaDpqypjkQ9v-Pn2WpU3SVPZTQBfVBbw.webp?r=40b"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABRE0eqA29GAei9z5RDKzilYQLLKCGSSfZfzjCZfxYhGeHgb8aW_nuvdmRGcT5a-kJDvkfMifNEb25LOC_i4MyH4boZb5J6hGJHtOKdspf6TqYK1f9O4A76Q5ke4Szge2sUQ-iw.webp?r=ff5"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdmPyujF_c7dK0cS-xz3YrxIPQVcEAbBic-bN3aMeTFJC4tjvQg4sk5SEz_qVqvIC-a0nuOuCOeStMSwBDVhMWAGEs7xAOr0AaieimeUephuXGQkhmWmf6Dc8T-PbYj-Ckok7w.webp?r=124"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABeX0nk9gVk3Hqm31NMuCt5MjZWj-A14lSH6h18B9GFTg_Bz-IDE-eh_IvnOkXcCdLMPTopBwG0GxvcCXHfhcRtKU2aQCFelRrURs2kL0RZLV0B50OY6OYWhf3hyyY1OTR3_PfA.webp?r=493"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdyK2tr67iZUL99aeWo2hRnY0WqQZNURcAi1cCV8FZLY1tatWC6eUbCF1k4MH-EnTHZ8CIIXd2qAl6I2K2DezQT5KaLNO6WvqAhrkTO9taEYPKAOwJ7AO_BDDJlvIEOw_mzMdA.webp?r=545"
+                    alt=""></li>
+        </ul>
+    </div><br><br>
+    <div class="text2">
+        <h3>K-Dramas</h3>
+        <ul type="none">
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYhP2dzxC4igydXvmeoX9EiSGvCzJW2cozZgdSc59pKPQB4WESZ5kPfwu4HI1Rg1vZEiRWxomR3ke0nsbh4e6nOy1UxGJnfZ8jbWziZCJeVQlXnB5ciKvH-ZmaUd3LVbtBOYFQ.webp?r=95e"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABeStnbOsHJpXTID3LyyXKv9TyLRhWhtzlo_0cEaZjeGuT-nP0D935aVX24Lw4zCr9TXVdxjO89Ngyi42smQObdAyGHN_kadyHMyxdiPSnYS0eaIdjXXIFDh_YbcEdPwhYdwmyA.webp?r=989"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdwdGWafCMz3NLD0zpE373Op2uqP1YzORmPo6Pvbn6JUx2vUpUywzqUa-b5KXLtwVli7CD_dKeHwoaamjwOuEO_1ji1wEQet4JyA0OqiSSut4r5IKUYPIr3MISk9es_FXK7vsQ.webp?r=754"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABWGzmsOs4CJDonnQT_Pivt3DZTsNw63WaD7gx6x6fMTK6pWkmudCIw5k8IUmakYg9ufC9D4DuciPAO1xVIW_xOaBmOyZryQh48tMvr0ao4So9VPjpJUbwQPIYbzjrwwA4g-f9Q.webp?r=ce6"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABbFQnR7S0se7QLvbuD218m8xpxBH_ca7912C0Nq7bjCzdPcp5BeRhFk-e3jidxzGaqit1Wxw7s_Nt9ezZ82ZTvMOilAhjH-qIBYV.webp?r=c82"
+                    alt=""></li>
+        </ul>
+    </div><br><br>
+    <div class="text3">
+        <h3>Scary Movies</h3>
+        <ul type="none">
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABfYnX6WePUy0ViEV9f6MZa38JND4V6GN-KzFRLKg3fw6oCZDc3-blfbPAyDklLMrE1UNX7TK-VqMRRzdSK2DFr79S62XS0kbsUY.jpg?r=898"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABShSIA5Bnhvk9kk9uvHFIMcFXD0wSBoqm5r8nOgGcA6wpEBB27JwjJZ9vGxp9JILr8xjxmmjigc_9Wp3EEpOqkraByJ6Zfs3jsI.jpg?r=459"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABQZ1u_eEqPIezZYPo_UKA5CQIeIwR-2BwhH3FV3zM6y4o-QXBwZCtXfJ8Hp-GlL8dPiPaINc1Jl-P61aNgnXkNSQ_zQlFUyYol4.jpg?r=0f7"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABXPTtOgWR5lvdynrqUQ0Hdew8ZE3EdZq99rYf0ldz0Qn3Lj4yfN9RY866CJ1lp-EN3_2HbVO27ntyuW_PgNpF3IS06gJdtkUS4I.jpg?r=f75"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABZzzdtAjwvc0pt2eTJsjevUHsi_QNra3U--3DD4TV8nlL-YSxpWa7B46TOGUFMxu6cpIHhMjzlNDHE8JFx4206Upf5ZPsjX-Yc0.jpg?r=fe3"
+                    alt=""></li>
+        </ul>
+    </div><br><br>
+    <div class="text4">
+        <h3>International Series</h3>
+        <ul type="none">
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABR_iZiIBOQRYPO_Au3JsvZtNtwz_LfAw-Q0JI3N8B7_XaLG5KHbYG8PKVTwHlEKRQ5QMKqQB0Bc69h5TSuGnfSsio9RB-UV_BD6ft5Tl8sUDtjndaaWng3LRqpumEr88269RvMkAbwoeOFI-sIESh5WoIZXO0Vx6Z8ieAicKZXr1e1eQJdiQ4R3Q2BA7UgcCnDb6wIHR9T6sI0LkCqZfjahNjLLx5et8NnYh-tcIeMnGho3UIIjzhvuGTwdoyrQ9o-6Kmf_q8P2KCNUo-mNI_sBR457efl1tFC__NLQk_MDuJQb7VJ7i6WbUSsUpgsnNWazsya4QP4uaZ5-ZmPKJ5UKcpw.jpg?r=ea2"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABUmLgKmFrl2Tq5jDmIBIdp-L6_fRFsTE7KslWARHa4Yb8f8q32MOBiACOoYAGFn4k8Pc_1P7QlN-F41Btkx4q8bp2gg0yA4kCWxamkIcyRVtyIoln6PDWQVi1_IAZHe4PALj.jpg?r=326"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABSitjBhxTkmKXKaLTESIa5iQ58nAyggjQUOYupjSwRe4gUR-_YAITsOHD6tTTZNuBfh0ssBesZYcvf9X7kTOjYj9LklBcD2gEr8rFmNxUtSBec4jGBl4Faf5hCl09TqioZr0.jpg?r=c8b"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABftngXkv1ikhyNoaEqkXrudJR9FAian1x69BfTZWlUbQeForeG0oBmbod4HEmbieMS48uhMAlQ8POQSPxIqtnUleve7czeH7v59tdTYpkD3SGlIiugEzMQ1wL55AcTAx9ECq.jpg?r=2f2"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABa6R0zawmvBIlpRMxH9N2cD-aKWcmyqM8q3d_u41QnzVuaTgU8vxi1cWa4Q5oLSVCRjVDIoC0opTfZO_s-hyMzZl1_8PGK449ohLgy9CvPNXpKKkgCeta667RBPXODjZ2UWr.jpg?r=095"
+                    alt=""></li>
+        </ul>
+    </div><br><br>
+    <div class="text5">
+        <h3>Romantic Series</h3>
+        <ul type="none">
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABTbjb6kxleFy57EBrs0HB0qnMIAY0EUKL1Kl-ODzW5aTa2RyahjeaJy8Ok7WiLsKJjb73OsX3rzj9rSunvmSSM8uiohmq0YACos.jpg?r=6f9"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABaPHrl7XiQMlwtan1xB4RAVGXOtlOJtoFFxlzjCihAJHRgWYCxKuz_-EVhsVM85uEzJdmkrS2wDis-PIPk85XeaSH9jG1xFbFK-TZrybUAZjrC607NSigfWn1GAoPx6KEbsI.jpg?r=869"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABb509jgLJkqO_KEMFctI9a392FQn1JO_79UNnAikFssW1DtGhoN37IAAcaXSkWtA9NwxFk-jf1z4QeiOstBM32EfLlwyYVjD3IM0__l7qgF4ZCXZI7ACthd8PzmZez-MJxzH.jpg?r=4f9"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABfnWJNRYnIuoZB9ucVlG-XEOUFVFZyhMnkM5CNCZQn35oGDOzQEUO6DemYVSlT4I4nPWGtvr323mp2dQ3-7W7u1RAgHMzLWK8Ckfg5SKTijhKJP40Wa7pahcJ6sA7I3pj6gKQEOb8STMgpc94y0gz07fU1tkESJo_eQaZCw5dklB2i1vIRPtAhkL-4iF26_TwvBQ4ixM.jpg?r=dee"
+                    alt=""></li>
+            <li><img height="225px" width="210px"
+                    src="https://occ-0-2085-2164.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABWjcHNt_OU2ZIT81H48qlw9z698l1_A4aSeWpMufa0QaLdhjULj9kREvR0ahuGXXGW-RilPcWp-zrOIv6NfENSgSiUdwHUNDk6ZPOcyoeI0WleEreIjjjmx8hFEawAUm18CP.jpg?r=3ae"
+                    alt=""></li>
+        </ul>
+    </div><br><br>
+    <div class="mm">
+        <h3>More reasons to join</h3>
+    </div>
+    <div class="vvv">
+        <div class="box1">
+            <h3>Enjoy on your TV</h3>
+            <p>Watch on smart TVs, PlayStation,<br> Xbox, Chromecast, Apple TV,<br> Blu-ray players and more.</p>
+        </div>
+        <div class="box2">
+            <h3>Download your shows <br> to watch offline</h3>
+            <p>Save your favourites easily and always <br> have something to watch.</p>
+        </div>
+        <div class="box3">
+            <h3>Watch everywhere</h3>
+            <p>Stream unlimited movies <br> and TV shows on your phone,<br> tablet, laptop and TV.</p>
+        </div>
+        <div class="box4">
+            <h3>Create profiles for kids</h3>
+            <p>Send kids on adventures with <br> their favourite characters in a <br> space made just for them —
+                <br>free with your membership.
+            </p>
+        </div>
+    </div>
+    <br><br><br>
+    <div class="para">
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+    </div><br>
+    <div class="emil">
+        <input class="inp" type="email" placeholder="Email address">
+        <button class="get">Get started ></button>
+    </div>
+    <footer>
+        <div class="f1">
+            <ul type="none">
+                <li><a href=""></a>FAQ</li>
+                <li><a href=""></a>Investor Relations</li>
+                <li><a href=""></a>Privacy </li>
+                <li><a href=""></a>Speed Test</li>
+            </ul><br><br><br>
+            <button><img
+                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAAjNJREFUSEvNlk2ITnEUxn+PLMjCnlnQMAhFRCZZ2szCVylKlIWhhigbO7GWJo1BSdlYsrDxkYWJohRKiCbKx2LYGR/R457p/2rced+ZO/dek//m7b2d//m955znPPcVU3w0xTz+T6DtuZLe1dGNQhXafg/sknS7KrQocAjYLel6rUDbncBdYFrBxP2S9heMHQn7q0Lbs4GVEyRYnd07DnQBHyS9KA0sctH2YWC7pHVF4vMxLWdoe2k2t0FJw6Mv2b6ZVfdQ0rG6gbeAl5IONBLbbo9nwHxJb+sGLgceARsk3bc9PQlqQNLRMrAxosknsX0QOAFsAWJ2c4BOSd//CTCS2u7P1LgP+AR0SPrcCmZ7JzBD0sVWMeOJJqqJ6vYAH1N1sfiHJL1u0o3Y3VfALCCs8Gcz6Big7TVAtHIr8CVB+4B43gusAu4BV4A+Sb9SJ7YBl4D43iPpclFg+OVC4DRwVtLX3FpE4iMJvELS8wR8ANxJsZskLS4ELCMG2+sTLMYQJ8y+S9KNwos/GbDta8CQpL2p2hBNm6SNtQNtL8qs7hmwRFKYQii7A4hWR8ufjIYWej2NV63tU8AO4FwurjsDXpUUn39OJaDtmUBYXKzJtxwwnGlZWpFQ+8ipCuxJDtQuyU1283EGvCDpTGVg8tY38W6UdL5Z221Hq08CCxo/qHSFtjdn7hOgUOOPFsBo62DmVN2NvydVgG2Zs8yTNDCBqNYCw5KeVp7hZHa18gzLwOLOb79wxB3SBHVGAAAAAElFTkSuQmCC"
+                    alt="">English</button>
+            <br><br>
+            <h2>Netflix India</h2><br><br>
+
+        </div>
+        <div class="f2">
+            <ul type="none">
+                <li><a href=""></a>Help Centre</li>
+                <li><a href=""></a>Jobs</li>
+                <li><a href=""></a>Cookie Preferences </li>
+                <li><a href=""></a>Legal Notices </li>
+            </ul>
+        </div>
+        <div class="f3">
+            <ul type="none">
+                <li><a href=""></a>Account </li>
+                <li><a href=""></a>Ways to Watch </li>
+                <li><a href=""></a>Corporate Information</li>
+                <li><a href=""></a>Only on Netflix </li>
+            </ul>
+        </div>
+        <div class="f4">
+            <ul type="none">
+                <li><a href=""></a>Media Centre </li>
+                <li><a href=""></a>Terms of Use</li>
+                <li><a href=""></a>Contact Us</li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
